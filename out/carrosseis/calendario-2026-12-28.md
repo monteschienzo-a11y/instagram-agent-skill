@@ -1,6 +1,6 @@
 # Calendário editorial · SALL Outlet · 28/12/2026 a 03/01/2027
 
-**RASCUNHO. Nada agendado.** Só segunda tem arte pronta para revisão; os outros dias são roteiro.
+**RASCUNHO. Nada agendado.** Segunda e terça têm arte pronta para revisão; os outros dias são roteiro.
 Horário: usar o melhor horário que o Metricool mostrar para a conta. Não há dado de audiência no projeto para sugerir um.
 
 | Dia | Tipo | Capa | Fotos reais (página do produto) | Depende do site no dia? |
@@ -23,14 +23,8 @@ Valores entre `{{ }}` são preenchidos no dia, olhando o site. O que foi visto e
 ### Seg 28 · pronto para revisão
 Pasta `2026-12-28-nike-corrida/`, com arte, legenda, texto alternativo e `REVISAO.md`.
 
-### Ter 29 · Nunca lave tênis branco na máquina
-1. Capa. Apoio: "Três passos na mão resolvem."
-2. **Tira cadarço e palmilha.** Escova seca primeiro, para soltar a poeira.
-3. **Água, sabão neutro, escova macia.** Movimento leve. Sem máquina e sem cloro.
-4. **Seca na sombra.** Papel branco dentro para puxar a umidade. Sol forte e secador, não.
-5. Resumo dos 3 passos e CTA.
-
-Legenda: Nunca lave tênis branco na máquina. Três passos na mão resolvem. / Escova seca, sabão neutro, sombra. Na dúvida, vale o que diz a etiqueta do tênis. / Os seminovos da loja estão no link da bio.
+### Ter 29 · pronto para revisão
+Pasta `2026-12-29-tenis-branco/`, com arte, legenda, texto alternativo, fontes e `REVISAO.md`.
 
 ### Qua 30 · Você mede seu pé em 3 passos
 1. Capa. Apoio: "O número muda de marca para marca. A medida do seu pé, não."

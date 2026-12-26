@@ -86,7 +86,7 @@ def slide_html(s, i, n, handle, locked):
     head = f'<div class="conta">{esc(handle)}</div><div class="num">{i}/{n}</div>'
     title, body = ed("h2", s.get("titulo", "")), ed("p", s.get("texto", ""))
     if kind == "etiqueta":
-        # [rotulo, valor] or [numero, produto, preco]
+        # [rotulo, valor] or [numero, texto, preco]; an empty preco leaves the text alone
         rows = "".join(
             f'<div class="linha">{ed("dt", r[0], "n" if len(r) == 3 else "")}'
             f'{ed("dd", r[1], "meio") if len(r) == 3 else ""}{ed("dd", r[-1])}</div>' for r in s["linhas"])
@@ -102,10 +102,14 @@ def slide_html(s, i, n, handle, locked):
     elif kind == "cta":
         core = (f'<div class="texto">{title}{body}{ed("div", s["botao"], "botao")}</div>'
                 f'{ed("div", s["assinatura"], "assina")}')
+    elif kind == "passo":
+        core = f'{ed("div", s["numero"], "grande")}<div class="texto">{title}{body}</div>'
     else:
         core = f'<div class="texto">{title}{body}</div>'
     band = '<div class="faixa">RASCUNHO · NÃO PUBLICAR</div>' if locked else ""
-    size = f' style="--t:{s["tamanho"]}px"' if "tamanho" in s else ""
+    # "tamanho": corpo do titulo; "painel": altura da faixa de cor da capa
+    var = [f"--{v}:{s[k]}px" for k, v in (("tamanho", "t"), ("painel", "painel")) if k in s]
+    size = f' style="{";".join(var)}"' if var else ""
     return f'<section class="slide {kind} {s.get("fundo", "")}"{size}>{photo(s)}{head}{core}{band}</section>'
 
 

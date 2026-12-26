@@ -47,11 +47,13 @@
 }
 
 /* 1 · capa */
-.capa .foto { inset: 0 0 500px 0; }
-.capa .texto { position: absolute; left: 96px; right: 96px; top: 884px; }
+.capa .foto { inset: 0 0 var(--painel, 500px) 0; }
+.capa .texto { position: absolute; left: 96px; right: 96px; top: calc(1384px - var(--painel, 500px)); }
 .capa h2 { line-height: 1.02; }
 .capa h2 { font-size: var(--t, 140px); }
 .capa p { margin-top: 20px; font-size: 42px; color: var(--lilas); }
+
+.capa.roxo p { color: var(--papel); }
 
 /* 2 · detalhe */
 .detalhe .foto { left: 0; right: 0; top: 0; height: 800px; }
@@ -83,11 +85,14 @@
 .etiqueta .linha .n { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 700; font-size: 140px; line-height: .8; }
 .etiqueta .linha .meio { flex: 1; text-align: left; font-size: 40px; font-weight: 400; }
 .etiqueta .linha:has(.n) { align-items: center; padding: 26px 0; }
-.etiqueta .linha:has(.n) dd:last-child { font-family: 'Big Shoulders', Impact, sans-serif; font-size: 84px; line-height: .9; white-space: nowrap; }
-.etiqueta .botao { margin-top: 30px; padding: 26px 0; text-align: center; background: var(--papel); color: var(--noite); font-size: 48px; font-weight: 700; }
+.etiqueta .linha:has(.n) dd:last-child:not(.meio) { font-family: 'Big Shoulders', Impact, sans-serif; font-size: 84px; line-height: .9; white-space: nowrap; }
+.etiqueta .botao { margin-top: 30px; padding: 26px 0; text-align: center; background: var(--roxo); color: var(--papel); font-size: 48px; font-weight: 700; }
 .etiqueta .assina { margin-top: 28px; text-align: center; font-size: 34px; line-height: 1; }
 .etiqueta.claro .tag { background: var(--roxo); color: var(--papel); }
 .etiqueta.claro .furo { background: var(--papel); }
+.etiqueta.claro .botao { background: var(--papel); color: var(--noite); }
+.etiqueta:not(.claro):not(.roxo) .furo { background: var(--noite); }
+.etiqueta:not(.claro) .n { color: var(--roxo); }
 .etiqueta.claro .linha, .etiqueta.claro .nota { border-color: var(--lilas); }
 
 /* numeração gigante: a pessoa desliza procurando o próprio número */
@@ -100,6 +105,17 @@
 .numero .texto p { font-size: 42px; line-height: 1.2; }
 .numero h2 { font-size: 124px; margin-top: 22px; white-space: nowrap; }
 .numero .pix { font-size: 36px; margin-top: 14px; }
+
+/* passo: um passo por slide, com o número da sequência */
+.passo .foto { inset: 0 0 500px 0; }
+.passo .grande {
+  position: absolute; left: 88px; top: 880px;
+  font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 700; font-size: 430px; line-height: .8;
+}
+.passo.claro .grande { color: var(--roxo); }
+.passo .texto { position: absolute; left: 350px; right: 88px; top: 890px; }
+.passo h2 { font-size: var(--t, 92px); line-height: 1; }
+.passo p { font-size: 42px; margin-top: 20px; }
 
 /* 4 · passos */
 .passos .texto { position: absolute; left: 96px; right: 96px; top: 452px; }
