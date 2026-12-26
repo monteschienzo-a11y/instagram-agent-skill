@@ -20,7 +20,7 @@ A tabela é a masculina e mostra US, UK, CM/JP e EU, **não o número brasileiro
 
 ## Para decidir
 
-- [ ] A capa diz "Método da Nike". A citação aprovada antes era a de terça; confirme esta também.
+- [x] Citar a Nike na capa: aprovado em 26/12/2026.
 - [ ] 01/01 é sugestão. Confirmar no Metricool que está livre.
 
 ## Para postar
