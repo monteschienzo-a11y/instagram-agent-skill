@@ -27,7 +27,7 @@ Registro com horário em `conferencia.json`. As 4 fotos são as das páginas dos
 
 ## Para decidir antes de aprovar
 
-- [ ] **Roxo:** não há código de cor oficial no projeto, e o site é preto e dourado. Usei `#6A2BD9` e `#1C0B36`. São as primeiras linhas de `tools/carousels/estilo.css`.
+- [x] **Roxo:** `#6A2BD9` aprovado em 26/12/2026 e registrado no `voice.md`.
 - [ ] **Condição:** a página de cada par diz "Seminovo", mas o cartão da vitrine mostra "Seminovo" e "Usado" juntos. Confirmar qual vale.
 - [ ] **"Nike de corrida":** é a linha dos modelos Downshifter e Winflo. O site não usa essa palavra.
 - [ ] **Repetição:** o `log.md` não registra carrossel de Adidas nem de chuteira. Conferir no Metricool se algum destes 3 pares já está na fila.

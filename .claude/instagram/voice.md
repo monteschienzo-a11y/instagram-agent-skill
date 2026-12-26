@@ -44,6 +44,7 @@ Este arquivo cobre várias contas. Antes de escrever qualquer coisa:
 - Nunca citar número de produtos sem o dono confirmar o número atual.
 - "Chegou" só com produto real confirmado. Nunca citar Roblox nem itens de jogo.
 - Visual dos stories (PROVISÓRIO, paleta neutra aprovada em 05/10/2026 até virem as cores oficiais): fundo #0F0F10, texto #F5F4EF, destaque #C6A15B, fonte Liberation Sans Bold.
+- Visual dos carrosséis (aprovado em 26/12/2026): roxo #6A2BD9, fundo escuro #1C0B36, fundo claro #F3EEFC, apoio #CDB4FF. Títulos e números em Big Shoulders Bold, texto em Instrument Sans. Gerador em tools/carousels.
 
 ## SALL IA — @sall.ia.10
 - O que é: estúdio de criação com IA para todos — vídeo, imagem, texto, chat com IA, arquivos, apresentações. "Da ideia ao conteúdo pronto." Não é só um chat.
