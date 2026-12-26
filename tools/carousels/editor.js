@@ -9,7 +9,8 @@
     return;
   }
 
-  const pending = s => /\{\{|\}\}/.test(s.textContent) || !!s.querySelector('.foto.vazia');
+  const blocked = document.body.dataset.bloqueado;
+  const pending = s => !!blocked || /\{\{|\}\}/.test(s.textContent) || !!s.querySelector('.foto.vazia');
 
   // A faixa de rascunho some sozinha quando não resta campo {{...}} nem foto vazia.
   function refresh() {
@@ -24,7 +25,7 @@
       });
     });
     const st = document.getElementById('estado');
-    st.textContent = left ? `RASCUNHO: ${left} slide(s) com campo pendente` : stale() ? 'FALTA CONFERIR HOJE NO SITE' : 'Pronto para exportar';
+    st.textContent = blocked ? `NÃO POSTAR: ${blocked}` : left ? `RASCUNHO: ${left} slide(s) com campo pendente` : stale() ? 'FALTA CONFERIR HOJE NO SITE' : 'Pronto para exportar';
     st.dataset.ok = left || stale() ? '0' : '1';
   }
 
@@ -42,7 +43,7 @@
   slides.forEach(s => {
     s.querySelectorAll('[data-ed]').forEach(e => { e.contentEditable = 'true'; e.spellcheck = true; });
     s.addEventListener('input', refresh);
-    s.querySelectorAll('.foto').forEach(f => {
+    s.querySelectorAll('.foto:not(.diagrama)').forEach(f => {
       f.title = 'Clique para trocar a foto';
       f.addEventListener('click', () => {
         const inp = document.createElement('input');

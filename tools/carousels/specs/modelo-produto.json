@@ -76,7 +76,7 @@
       "preco": "{{R$ 0,00}}",
       "pix": "{{R$ 0,00}}",
       "tamanho": "{{00}}",
-      "condicao": "{{SEMINOVO ou USADO}}"
+      "condicao": "{{condição do cadastro}}"
     }
   ]
 }

@@ -15,7 +15,8 @@ The lock: a slide with an unfilled {{field}} or no real photo is drawn with a
 Same if the spec carries day data ("tem_dado_do_dia") and "conferido_em" is not
 today: price, stock, size and condition are only true on the day someone looked.
 Run conferir.js first; it reads the product pages and stamps the date.
-[[dia]] in any text prints that date. Never put stock, generic or
+[[dia]] in any text prints that date. "bloqueado": "reason" holds a deck back for
+good (replaced, repeated); "diagrama": "name" draws diagramas/name.svg. Never put stock, generic or
 generated product images in assets/: only the real thing.
 """
 
@@ -64,6 +65,9 @@ def ed(tag, text, cls=""):
 
 
 def photo(s):
+    if "diagrama" in s:  # own drawing from diagramas/, not a photo of a product
+        svg = (HERE / "diagramas" / f"{s['diagrama']}.svg").read_text(encoding="utf-8")
+        return f'<div class="foto diagrama">{svg}</div>'
     if "foto" not in s:
         return ""
     path = ROOT / s["foto"] if s["foto"] else None
@@ -145,7 +149,7 @@ body:not(.puro) .moldura .slide{{transform:scale(.5);transform-origin:0 0}}
 body:not(.puro) .foto{{cursor:pointer}} [data-ed]:hover{{outline:3px dashed #ffb800}} [data-ed]:focus{{outline:4px solid #ffb800}}
 .textos{{padding:0 24px 60px;max-width:900px}} .textos h3{{margin:28px 0 10px}}
 .textos pre{{white-space:pre-wrap;font:16px/1.5 'Instrument Sans',Arial;background:#fff;padding:20px;margin-bottom:10px}}
-</style></head><body data-conferido="{html.escape(spec.get('conferido_em', '')) if spec.get('tem_dado_do_dia') else 'livre'}">
+</style></head><body data-bloqueado="{html.escape(spec.get('bloqueado', ''))}" data-conferido="{html.escape(spec.get('conferido_em', '')) if spec.get('tem_dado_do_dia') else 'livre'}">
 <div class="painel"><strong>{html.escape(spec['nome'])}</strong><span id="estado"></span>
 <button id="exportar">Exportar PNG 1080x1350</button><button id="salvar">Salvar cópia editada</button>
 <small>Clique num texto para editar. Clique numa foto para trocar.</small>{check}</div>
@@ -168,7 +172,7 @@ def main():
     stale = bool(spec.get("tem_dado_do_dia")) and checked != today
     locks = [is_pending(s) for s in spec["slides"]]
     # One unfinished slide holds back the whole post, so every slide wears the band.
-    if any(locks) or PEND.search(spec["legenda"]) or stale:
+    if any(locks) or PEND.search(spec["legenda"]) or stale or spec.get("bloqueado"):
         blocked, locks = [i for i, p in enumerate(locks, 1) if p], [True] * len(locks)
     else:
         blocked = []
@@ -192,6 +196,8 @@ def main():
         "\n".join(f"{i}. {s['alt']}" for i, s in enumerate(spec["slides"], 1)) + "\n", encoding="utf-8")
 
     if any(locks):
+        if spec.get("bloqueado"):
+            print(f"\nBLOQUEADO: {spec['bloqueado']}")
         print(f"\nNÃO PUBLICÁVEL. Slides com pendência: {blocked or 'nenhum'}."
               + (f" Dados conferidos em {checked or 'NUNCA'}, hoje é {today}." if stale else ""))
         sys.exit(2)

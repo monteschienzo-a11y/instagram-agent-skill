@@ -48,6 +48,9 @@
   padding: 22px 32px; max-width: 72%; line-height: 1.25;
 }
 
+.slide .foto.diagrama { background: var(--papel); }
+.slide .foto.diagrama svg { display: block; width: 100%; height: 100%; }
+
 /* 1 · capa */
 .capa .foto { inset: 0 0 var(--painel, 500px) 0; }
 .capa .texto { position: absolute; left: 96px; right: 96px; top: calc(1384px - var(--painel, 500px)); }
@@ -165,7 +168,7 @@ body:not(.puro) .moldura .slide{transform:scale(.5);transform-origin:0 0}
 body:not(.puro) .foto{cursor:pointer} [data-ed]:hover{outline:3px dashed #ffb800} [data-ed]:focus{outline:4px solid #ffb800}
 .textos{padding:0 24px 60px;max-width:900px} .textos h3{margin:28px 0 10px}
 .textos pre{white-space:pre-wrap;font:16px/1.5 'Instrument Sans',Arial;background:#fff;padding:20px;margin-bottom:10px}
-</style></head><body data-conferido="">
+</style></head><body data-bloqueado="" data-conferido="">
 <div class="painel"><strong>MODELO · carrossel de produto (não publicável)</strong><span id="estado"></span>
 <button id="exportar">Exportar PNG 1080x1350</button><button id="salvar">Salvar cópia editada</button>
 <small>Clique num texto para editar. Clique numa foto para trocar.</small><p class="aviso">Conferir no site antes de postar: <a href="{{link da página do produto}}" target="_blank" rel="noopener">{{nome}}</a> <button id="conferi">Conferi hoje: preço, tamanho e estoque batem</button></p></div>
@@ -193,7 +196,8 @@ SALL Outlet — exclusividade e estilo.</pre><button data-copiar="leg">Copiar le
     return;
   }
 
-  const pending = s => /\{\{|\}\}/.test(s.textContent) || !!s.querySelector('.foto.vazia');
+  const blocked = document.body.dataset.bloqueado;
+  const pending = s => !!blocked || /\{\{|\}\}/.test(s.textContent) || !!s.querySelector('.foto.vazia');
 
   // A faixa de rascunho some sozinha quando não resta campo {{...}} nem foto vazia.
   function refresh() {
@@ -208,7 +212,7 @@ SALL Outlet — exclusividade e estilo.</pre><button data-copiar="leg">Copiar le
       });
     });
     const st = document.getElementById('estado');
-    st.textContent = left ? `RASCUNHO: ${left} slide(s) com campo pendente` : stale() ? 'FALTA CONFERIR HOJE NO SITE' : 'Pronto para exportar';
+    st.textContent = blocked ? `NÃO POSTAR: ${blocked}` : left ? `RASCUNHO: ${left} slide(s) com campo pendente` : stale() ? 'FALTA CONFERIR HOJE NO SITE' : 'Pronto para exportar';
     st.dataset.ok = left || stale() ? '0' : '1';
   }
 
@@ -226,7 +230,7 @@ SALL Outlet — exclusividade e estilo.</pre><button data-copiar="leg">Copiar le
   slides.forEach(s => {
     s.querySelectorAll('[data-ed]').forEach(e => { e.contentEditable = 'true'; e.spellcheck = true; });
     s.addEventListener('input', refresh);
-    s.querySelectorAll('.foto').forEach(f => {
+    s.querySelectorAll('.foto:not(.diagrama)').forEach(f => {
       f.title = 'Clique para trocar a foto';
       f.addEventListener('click', () => {
         const inp = document.createElement('input');

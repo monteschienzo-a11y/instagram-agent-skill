@@ -22,6 +22,13 @@ const path = require('path');
   const rows = await Promise.all(spec.produtos.map(async want => {
     const page = await ctx.newPage();
     let text = '';
+    // O cadastro que a própria vitrine baixa é quem diz a condição; o selo "SEMINOVO" é só etiqueta.
+    const slug = new URL(want.url).pathname.split('/').pop();
+    let record;
+    page.on('response', async r => {
+      if (!/\/rest\/v1\/products/.test(r.url())) return;
+      try { record = [].concat(await r.json()).find(x => x.slug === slug && x.condition) || record; } catch {}
+    });
     try {
       await page.goto(want.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
       await page.waitForSelector('text=/Peça única|esgotado|TAMANHO/i', { timeout: 20000 });
@@ -34,11 +41,13 @@ const path = require('path');
     for (let i = sizeAt + 1; sizeAt >= 0 && /^\d{2}([.,]5)?$/.test(lines[i] || ''); i++) sizes.push(lines[i]);
     const seen = {
       preco: lines[pixAt - 2], pix: lines[pixAt - 1], tamanho: sizes.join(', '),
-      condicao: lines.find(l => /^(NOVO|SEMINOVO|USADO)$/.test(l)) || '',
+      condicao: record ? String(record.condition).toUpperCase() : 'cadastro não lido',
+      selo: lines.find(l => /^(NOVO|SEMINOVO|USADO)$/.test(l)) || '',
       estoque: /esgotado/i.test(text) ? 'ESGOTADO' : /Peça única/i.test(text) ? 'peça única' : 'disponível',
     };
     const diferencas = ['preco', 'pix', 'tamanho', 'condicao']
       .filter(k => seen[k] !== want[k]).map(k => `${k}: arte "${want[k]}", site "${seen[k]}"`);
+    if (record && record.stock < 1) seen.estoque = 'ESGOTADO';
     if (seen.estoque === 'ESGOTADO') diferencas.push('ESGOTADO: tirar da arte');
     return { nome: want.nome, url: want.url, visto: seen, ok: !diferencas.length, diferencas };
   }));

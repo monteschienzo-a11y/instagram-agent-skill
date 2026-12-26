@@ -1,0 +1,72 @@
+{
+  "nome": "SALL Outlet · Você mede seu pé em 3 passos",
+  "data": "2027-01-01",
+  "slug": "medir-o-pe",
+  "conta": "@sall.outlet.10",
+  "slides": [
+    {
+      "tipo": "capa",
+      "fundo": "roxo",
+      "diagrama": "capa",
+      "titulo": "Você mede seu pé em 3 passos",
+      "tamanho": 128,
+      "painel": 500,
+      "texto": "Papel, caneta e régua. Método da Nike.",
+      "alt": "Desenho de um pé sobre uma folha, com uma linha de medida do dedão ao calcanhar. Texto: Você mede seu pé em 3 passos. Papel, caneta e régua. Método da Nike."
+    },
+    {
+      "tipo": "passo",
+      "fundo": "claro",
+      "diagrama": "papel",
+      "numero": "1",
+      "titulo": "Prende o papel no chão",
+      "texto": "Chão duro e plano. O papel não pode escorregar.",
+      "alt": "Desenho de uma folha presa com fita nos quatro cantos sobre um piso. Passo 1: prende o papel no chão, duro e plano, sem deixar escorregar."
+    },
+    {
+      "tipo": "passo",
+      "fundo": "roxo",
+      "diagrama": "marcar",
+      "numero": "2",
+      "titulo": "Pisa e marca",
+      "texto": "Um pé no papel, pés na largura dos ombros. Alguém marca o dedão e o calcanhar, com a caneta em pé.",
+      "alt": "Desenho de um pé sobre a folha, com uma marca na ponta do dedão e outra no calcanhar, e uma caneta na vertical. Passo 2: pisa e marca."
+    },
+    {
+      "tipo": "passo",
+      "fundo": "claro",
+      "diagrama": "medir",
+      "numero": "3",
+      "titulo": "Mede os dois pés",
+      "texto": "Meça entre as marcas, em cm. Repita no outro pé e use a maior.",
+      "alt": "Desenho de uma régua entre as duas marcas e duas barras comparando os pés, com a maior destacada. Passo 3: mede os dois pés e usa a maior medida."
+    },
+    {
+      "tipo": "etiqueta",
+      "titulo": "Antes de pedir",
+      "linhas": [
+        [
+          "1",
+          "Papel preso no chão",
+          ""
+        ],
+        [
+          "2",
+          "Marca dedão e calcanhar",
+          ""
+        ],
+        [
+          "3",
+          "Usa o pé maior",
+          ""
+        ]
+      ],
+      "nota": "Essa medida não é o CM da caixa do tênis. Compare na tabela da marca. Na da Nike, entre dois números, vá no maior.",
+      "botao": "Veja os tênis: link na bio",
+      "assinatura": "SALL Outlet — exclusividade e estilo.",
+      "alt": "Resumo: 1, papel preso no chão. 2, marca dedão e calcanhar. 3, usa o pé maior. Essa medida não é o CM da caixa do tênis. Veja os tênis: link na bio.",
+      "tamanho": 92
+    }
+  ],
+  "legenda": "Você mede seu pé em 3 passos, com papel, caneta e régua.\n\n1. Prende uma folha em um chão duro e plano.\n2. Pisa com um pé, pés na largura dos ombros, e pede para alguém marcar o dedão e o calcanhar.\n3. Mede entre as marcas, repete no outro pé e usa a maior.\n\nAtenção: essa medida em centímetros não é o CM impresso na caixa do tênis. Cada marca tem a sua tabela de tamanho, então confira antes de pedir. O método é o do guia de medidas da Nike.\n\nQuer ver os tênis da loja? Link na bio.\n\nSALL Outlet — exclusividade e estilo.\n\n#tamanhodetenis #comomediropé #guiadetamanho"
+}

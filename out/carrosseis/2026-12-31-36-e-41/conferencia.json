@@ -1,0 +1,48 @@
+{
+  "conferido_em": "2026-12-26T17:15:05.317Z",
+  "tudo_bate": true,
+  "produtos": [
+    {
+      "nome": "36 · Jordan Max Aura",
+      "url": "https://www.salloutlet.com/produto/jordonmaxaura",
+      "visto": {
+        "preco": "R$ 209,00",
+        "pix": "R$ 198,55",
+        "tamanho": "36",
+        "condicao": "USADO",
+        "selo": "USADO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    },
+    {
+      "nome": "41 · Nike Winflo 11",
+      "url": "https://www.salloutlet.com/produto/tenis-nike-winflo-11",
+      "visto": {
+        "preco": "R$ 270,00",
+        "pix": "R$ 256,50",
+        "tamanho": "41",
+        "condicao": "USADO",
+        "selo": "SEMINOVO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    },
+    {
+      "nome": "41 · Nike Downshifter 14",
+      "url": "https://www.salloutlet.com/produto/tenis-nike-downshifter-14",
+      "visto": {
+        "preco": "R$ 250,00",
+        "pix": "R$ 237,50",
+        "tamanho": "41",
+        "condicao": "USADO",
+        "selo": "SEMINOVO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    }
+  ]
+}

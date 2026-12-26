@@ -20,9 +20,9 @@
       "fundo": "claro",
       "foto": "assets/carrosseis/2026-12-29-tenis-branco/1-cadarco-e-palmilha.jpg",
       "numero": "1",
-      "titulo": "Tira cadarço e palmilha",
-      "texto": "Lava os dois separados. A palmilha só volta depois de seca.",
-      "alt": "Tênis branco visto de cima, com o cadarço e a palmilha à mostra. Passo 1: tira cadarço e palmilha. Lava os dois separados. A palmilha só volta depois de seca."
+      "titulo": "Tira o cadarço",
+      "texto": "Lava à parte, na mão. A palmilha, só se precisar, e volta depois de seca.",
+      "alt": "Tênis branco visto de cima, com o cadarço à mostra. Passo 1: tira o cadarço. Lava à parte, na mão. A palmilha, só se precisar, e volta depois de seca."
     },
     {
       "tipo": "passo",
@@ -30,17 +30,17 @@
       "foto": "assets/carrosseis/2026-12-29-tenis-branco/2-tecido.jpg",
       "numero": "2",
       "titulo": "Sabão neutro, escova macia",
-      "texto": "Pouca água e movimento leve. Nada de cloro no tecido.",
-      "alt": "Close da trama do tecido na frente do tênis branco. Passo 2: sabão neutro, escova macia. Pouca água e movimento leve. Nada de cloro no tecido."
+      "texto": "Pouco sabão, movimento leve. Nada de cloro no tecido.",
+      "alt": "Close da trama do tecido na frente do tênis branco. Passo 2: sabão neutro, escova macia. Pouco sabão, movimento leve. Nada de cloro no tecido."
     },
     {
       "tipo": "passo",
       "fundo": "claro",
       "foto": "assets/carrosseis/2026-12-29-tenis-branco/3-par-na-sombra.jpg",
       "numero": "3",
-      "titulo": "Seca na sombra",
-      "texto": "Papel branco dentro puxa a umidade. Secadora e sol forte, não.",
-      "alt": "Tênis branco de lado, sobre degrau de granito. Passo 3: seca na sombra. Papel branco dentro puxa a umidade. Secadora e sol forte, não."
+      "titulo": "Seca ao ar",
+      "texto": "Em temperatura ambiente, até secar por completo. Secadora, não.",
+      "alt": "Tênis branco de lado, sobre degrau de granito. Passo 3: seca ao ar. Em temperatura ambiente, até secar por completo. Secadora, não."
     },
     {
       "tipo": "etiqueta",
@@ -48,7 +48,7 @@
       "linhas": [
         [
           "1",
-          "Cadarço e palmilha à parte",
+          "Cadarço lavado à parte",
           ""
         ],
         [
@@ -58,16 +58,16 @@
         ],
         [
           "3",
-          "Sombra, com papel dentro",
+          "Secar ao ar, sem secadora",
           ""
         ]
       ],
       "nota": "Na dúvida, siga a etiqueta de cuidado do seu tênis.",
       "botao": "Veja os tênis: link na bio",
       "assinatura": "SALL Outlet — exclusividade e estilo.",
-      "alt": "Resumo em forma de etiqueta: 1, cadarço e palmilha à parte. 2, sabão neutro, escova macia. 3, sombra, com papel dentro. Veja os tênis: link na bio.",
+      "alt": "Resumo em forma de etiqueta: 1, cadarço lavado à parte. 2, sabão neutro, escova macia. 3, secar ao ar, sem secadora. Veja os tênis: link na bio.",
       "tamanho": 98
     }
   ],
-  "legenda": "Nunca lave tênis branco na máquina. A própria Nike não recomenda, e na mão dá para fazer em 3 passos.\n\n1. Tira o cadarço e a palmilha e lava separado.\n2. Escova macia com água e sabão neutro, sem cloro no tecido.\n3. Seca na sombra, com papel branco dentro. Secadora e sol forte, não.\n\nCada material pede um cuidado. Na dúvida, siga a etiqueta do seu tênis.\n\nQuer ver os seminovos da loja? Link na bio.\n\nSALL Outlet — exclusividade e estilo.\n\n#tenisbranco #comolimpartenis #tenisnike"
+  "legenda": "Nunca lave tênis branco na máquina. A própria Nike não recomenda, e na mão dá para fazer em 3 passos.\n\n1. Tira o cadarço e lava à parte. A palmilha, só se precisar.\n2. Escova macia com água e sabão neutro, sem cloro no tecido.\n3. Seca ao ar, em temperatura ambiente. Secadora, não.\n\nCada material pede um cuidado. Na dúvida, siga a etiqueta do seu tênis.\n\nQuer ver os tênis da loja? Link na bio.\n\nSALL Outlet — exclusividade e estilo.\n\n#tenisbranco #comolimpartenis #tenisnike"
 }
