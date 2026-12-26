@@ -9,3 +9,5 @@
 - 2026-10-05 · SALL Outlet · carrossel 8 slides · capa "VOCÊ NÃO PRECISA DE 4 LOJAS" (81) · roupa, tênis, chuteira e variedade · sem número de produtos
 - 2026-10-06 · SALL Loja · reel corrigido · cartão "ACABOU DE CHEGAR, MANO." → "OLHA ISSO, MANO." (sem item novo confirmado); MP4-guia em out/reels/sallloja-roblox-corrigido.mp4
 - 2026-10-06 · SALL Loja · legenda do reel corrigida: "Item de Roblox novo acabou de chegar na SALL." → "O item que faltava no seu Roblox. Garante o seu pelo link na bio."
+- 2026-12-25 · SALL Outlet · post publicado com os dois Nike Downshifter 13 (preto 39 e branco 40) · informado pelo revisor
+- 2026-12-26 · SALL Outlet · já na fila: chuteiras em 28/12; New Balance 574 e Nike Full Force Low em 30/12 · informado pelo revisor, fila não vista daqui

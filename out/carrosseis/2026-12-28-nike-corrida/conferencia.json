@@ -1,0 +1,45 @@
+{
+  "conferido_em": "2026-12-26T16:36:28.408Z",
+  "tudo_bate": true,
+  "produtos": [
+    {
+      "nome": "39 · Nike Downshifter 13 preto",
+      "url": "https://www.salloutlet.com/produto/nike-downshifter",
+      "visto": {
+        "preco": "R$ 180,00",
+        "pix": "R$ 171,00",
+        "tamanho": "39",
+        "condicao": "SEMINOVO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    },
+    {
+      "nome": "40 · Nike Downshifter 13 Branco",
+      "url": "https://www.salloutlet.com/produto/nike-downshifter-13",
+      "visto": {
+        "preco": "R$ 200,00",
+        "pix": "R$ 190,00",
+        "tamanho": "40",
+        "condicao": "SEMINOVO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    },
+    {
+      "nome": "41 · Tênis Nike winflo 11",
+      "url": "https://www.salloutlet.com/produto/tenis-nike-winflo-11",
+      "visto": {
+        "preco": "R$ 270,00",
+        "pix": "R$ 256,50",
+        "tamanho": "41",
+        "condicao": "SEMINOVO",
+        "estoque": "peça única"
+      },
+      "ok": true,
+      "diferencas": []
+    }
+  ]
+}

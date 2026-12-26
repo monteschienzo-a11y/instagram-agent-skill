@@ -1,0 +1,102 @@
+{
+  "nome": "SALL Outlet · 36 ou 41, 1 par de cada",
+  "data": "2026-12-31",
+  "slug": "36-e-41",
+  "conta": "@sall.outlet.10",
+  "tem_dado_do_dia": true,
+  "conferido_em": "2026-12-26",
+  "produtos": [
+    {
+      "nome": "36 · Jordan Max Aura",
+      "url": "https://www.salloutlet.com/produto/jordonmaxaura",
+      "preco": "R$ 209,00",
+      "pix": "R$ 198,55",
+      "tamanho": "36",
+      "condicao": "USADO"
+    },
+    {
+      "nome": "41 · Nike Winflo 11",
+      "url": "https://www.salloutlet.com/produto/tenis-nike-winflo-11",
+      "preco": "R$ 270,00",
+      "pix": "R$ 256,50",
+      "tamanho": "41",
+      "condicao": "USADO"
+    },
+    {
+      "nome": "41 · Nike Downshifter 14",
+      "url": "https://www.salloutlet.com/produto/tenis-nike-downshifter-14",
+      "preco": "R$ 250,00",
+      "pix": "R$ 237,50",
+      "tamanho": "41",
+      "condicao": "USADO"
+    }
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "foto": "assets/carrosseis/2026-12-31-36-e-41/capa-jordan.jpg",
+      "titulo": "Você calça 36 ou 41?",
+      "texto": "Três tênis usados. Só 1 par de cada.",
+      "alt": "Close de um tênis Jordan Max Aura preto com detalhes dourados. Texto: Você calça 36 ou 41? Três tênis usados. Só 1 par de cada."
+    },
+    {
+      "tipo": "numero",
+      "fundo": "roxo",
+      "foto": "assets/carrosseis/2026-12-31-36-e-41/36-jordan-max-aura.jpg",
+      "foco": "50% 62%",
+      "numero": "36",
+      "texto": "Jordan Max Aura\nUsado",
+      "preco": "R$ 209",
+      "pix": "R$ 198,55 no Pix",
+      "alt": "Par de tênis Jordan Max Aura preto com detalhes dourados e brancos sobre degrau de granito. Texto: número 36, usado, R$ 209, ou R$ 198,55 no Pix."
+    },
+    {
+      "tipo": "numero",
+      "foto": "assets/carrosseis/2026-12-31-36-e-41/41-winflo-11.jpg",
+      "foco": "50% 54%",
+      "numero": "41",
+      "texto": "Nike Winflo 11 preto\nUsado",
+      "preco": "R$ 270",
+      "pix": "R$ 256,50 no Pix",
+      "alt": "Par de tênis Nike Winflo 11 preto com logo branco sobre degrau de granito. Texto: número 41, usado, R$ 270, ou R$ 256,50 no Pix."
+    },
+    {
+      "tipo": "numero",
+      "fundo": "roxo",
+      "foto": "assets/carrosseis/2026-12-31-36-e-41/41-downshifter-14.jpg",
+      "foco": "50% 55%",
+      "numero": "41",
+      "texto": "Nike Downshifter 14 preto\nUsado",
+      "preco": "R$ 250",
+      "pix": "R$ 237,50 no Pix",
+      "alt": "Par de tênis Nike Downshifter 14 preto com entressola branca sobre degrau de granito. Texto: número 41, usado, R$ 250, ou R$ 237,50 no Pix."
+    },
+    {
+      "tipo": "etiqueta",
+      "fundo": "claro",
+      "titulo": "Achou o seu?",
+      "linhas": [
+        [
+          "36",
+          "Jordan Max Aura",
+          "R$ 209"
+        ],
+        [
+          "41",
+          "Nike Winflo 11",
+          "R$ 270"
+        ],
+        [
+          "41",
+          "Downshifter 14",
+          "R$ 250"
+        ]
+      ],
+      "nota": "Preço e estoque vistos em [[dia]]. Vale o que estiver no site.",
+      "botao": "Garante o seu: link na bio",
+      "assinatura": "SALL Outlet — exclusividade e estilo.",
+      "alt": "Etiqueta com o resumo: 36, Jordan Max Aura, R$ 209. 41, Nike Winflo 11, R$ 270. 41, Downshifter 14, R$ 250. Garante o seu: link na bio."
+    }
+  ],
+  "legenda": "Você calça 36 ou 41? São três tênis usados e só existe um par de cada.\n\n36 · Jordan Max Aura · R$ 209,00 (R$ 198,55 no Pix)\n41 · Nike Winflo 11 · R$ 270,00 (R$ 256,50 no Pix)\n41 · Nike Downshifter 14 · R$ 250,00 (R$ 237,50 no Pix)\n\nFotos reais do catálogo da loja. Preço e estoque vistos no site em [[dia]]; vale o que estiver lá na hora da compra.\n\nGarante o seu pelo link na bio.\n\nSALL Outlet — exclusividade e estilo.\n\n#tenisusado #tenisnike #tenisjordan"
+}

@@ -1,0 +1,153 @@
+/* SALL Outlet · carrossel 1080x1350.
+   Paleta roxa aprovada em 26/12/2026 (ver .claude/instagram/voice.md). */
+:root {
+  --noite: #1c0b36;   /* fundo escuro */
+  --roxo: #6a2bd9;    /* roxo da marca, cor de ação */
+  --lilas: #cdb4ff;   /* texto de apoio sobre escuro */
+  --papel: #f3eefc;   /* fundo claro */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.slide {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden;
+  font-family: 'Instrument Sans', 'Liberation Sans', Arial, sans-serif;
+  background: var(--noite); color: var(--papel);
+}
+.slide.claro { background: var(--papel); color: var(--noite); }
+.slide.roxo { background: var(--roxo); }
+
+/* Rodapé fixo, sempre sobre cor chapada: o @ viaja junto quando alguém printa */
+.slide .conta, .slide .num {
+  position: absolute; bottom: 52px; font-size: 34px; line-height: 1; font-weight: 700; z-index: 5;
+}
+.slide .conta { left: 96px; }
+.slide .num { right: 96px; font-variant-numeric: tabular-nums; }
+
+.slide h2 {
+  font-family: 'Big Shoulders', 'Liberation Sans Narrow', Impact, sans-serif;
+  font-weight: 700; text-transform: uppercase; line-height: .9; text-wrap: balance;
+}
+.slide p { font-size: 44px; line-height: 1.3; text-wrap: pretty; }
+
+/* Foto real. "cobrir" preenche o quadro; "inteiro" mostra o produto todo;
+   "recorte" funde fundo branco de catálogo no papel lilás. */
+.slide .foto { position: absolute; overflow: hidden; background: #fff; }
+.slide .foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.slide .foto.inteiro img { object-fit: contain; }
+.slide .foto.recorte { background: var(--papel); }
+.slide .foto.recorte img { object-fit: contain; mix-blend-mode: multiply; }
+.slide .foto.vazia {
+  background: repeating-linear-gradient(-45deg, #e4d8fb 0 26px, #d8c7f7 26px 52px);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+}
+.slide .foto.vazia span {
+  background: var(--noite); color: var(--papel); font-size: 34px; font-weight: 700;
+  padding: 22px 32px; max-width: 72%; line-height: 1.25;
+}
+
+.slide .foto.diagrama { background: var(--papel); }
+.slide .foto.diagrama svg { display: block; width: 100%; height: 100%; }
+
+/* 1 · capa */
+.capa .foto { inset: 0 0 var(--painel, 500px) 0; }
+.capa .texto { position: absolute; left: 96px; right: 96px; top: calc(1384px - var(--painel, 500px)); }
+.capa h2 { line-height: 1.02; }
+.capa h2 { font-size: var(--t, 140px); }
+.capa p { margin-top: 20px; font-size: 42px; color: var(--lilas); }
+
+.capa.roxo p { color: var(--papel); }
+
+/* 2 · detalhe */
+.detalhe .foto { left: 0; right: 0; top: 0; height: 800px; }
+.detalhe .texto { position: absolute; left: 96px; right: 96px; top: 856px; }
+.detalhe h2 { font-size: var(--t, 108px); }
+.detalhe p { margin-top: 24px; }
+
+/* 3 · etiqueta de loja: os dados que precisam ser conferidos no dia */
+.etiqueta .tag {
+  position: absolute; left: 96px; right: 96px; top: 72px; bottom: 132px;
+  background: var(--papel); color: var(--noite); padding: 156px 72px 48px;
+  clip-path: polygon(110px 0, calc(100% - 110px) 0, 100% 110px, 100% 100%, 0 100%, 0 110px);
+  display: flex; flex-direction: column;
+}
+.etiqueta .furo {
+  position: absolute; left: 50%; top: 50px; width: 64px; height: 64px;
+  margin-left: -32px; border-radius: 50%; background: var(--roxo);
+}
+.etiqueta h2 { font-size: var(--t, 104px); }
+.etiqueta dl { margin-top: auto; }
+.etiqueta .linha {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 40px;
+  padding: 25px 0; border-top: 3px solid var(--noite);
+}
+.etiqueta dt { font-size: 36px; }
+.etiqueta dd { font-size: 50px; font-weight: 700; text-align: right; line-height: 1.12; }
+.etiqueta .nota { font-size: 32px; padding-top: 22px; border-top: 3px solid var(--noite); }
+
+.etiqueta .linha .n { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 700; font-size: 140px; line-height: .8; }
+.etiqueta .linha .meio { flex: 1; text-align: left; font-size: 40px; font-weight: 400; }
+.etiqueta .linha:has(.n) { align-items: center; padding: 26px 0; }
+.etiqueta .linha:has(.n) dd:last-child:not(.meio) { font-family: 'Big Shoulders', Impact, sans-serif; font-size: 84px; line-height: .9; white-space: nowrap; }
+.etiqueta .botao { margin-top: 30px; padding: 26px 0; text-align: center; background: var(--roxo); color: var(--papel); font-size: 48px; font-weight: 700; }
+.etiqueta .assina { margin-top: 28px; text-align: center; font-size: 34px; line-height: 1; }
+.etiqueta.claro .tag { background: var(--roxo); color: var(--papel); }
+.etiqueta.claro .furo { background: var(--papel); }
+.etiqueta.claro .botao { background: var(--papel); color: var(--noite); }
+.etiqueta:not(.claro):not(.roxo) .furo { background: var(--noite); }
+.etiqueta:not(.claro) .n { color: var(--roxo); }
+.etiqueta.claro .linha, .etiqueta.claro .nota { border-color: var(--lilas); }
+
+/* numeração gigante: a pessoa desliza procurando o próprio número */
+.numero .foto { inset: 0 0 470px 0; }
+.numero .grande {
+  position: absolute; left: 84px; bottom: 116px; z-index: 2;
+  font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 700; font-size: 520px; line-height: .8; letter-spacing: -.02em;
+}
+.numero .texto { position: absolute; left: 590px; right: 80px; top: 900px; }
+.numero .texto p { font-size: 42px; line-height: 1.2; }
+.numero h2 { font-size: 124px; margin-top: 22px; white-space: nowrap; }
+.numero .pix { font-size: 36px; margin-top: 14px; }
+
+/* passo: um passo por slide, com o número da sequência */
+.passo .foto { inset: 0 0 500px 0; }
+.passo .grande {
+  position: absolute; left: 88px; top: 880px;
+  font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 700; font-size: 430px; line-height: .8;
+}
+.passo.claro .grande { color: var(--roxo); }
+.passo .texto { position: absolute; left: 350px; right: 88px; top: 890px; }
+.passo h2 { font-size: var(--t, 92px); line-height: 1; }
+.passo p { font-size: 42px; margin-top: 20px; }
+
+/* 4 · passos */
+.passos .texto { position: absolute; left: 96px; right: 96px; top: 452px; }
+.passos h2 { font-size: var(--t, 112px); }
+.passos ol { list-style: none; margin-top: 36px; }
+.passos li {
+  display: grid; grid-template-columns: 112px 1fr; align-items: start;
+  padding: 26px 0; border-top: 3px solid currentColor; font-size: 42px; line-height: 1.26;
+}
+.passos li b {
+  font-family: 'Big Shoulders', Impact, sans-serif; font-size: 96px; line-height: .82; color: var(--roxo);
+}
+.passos .foto { left: 0; right: 0; top: 0; height: 400px; }
+
+/* 5 · chamada final */
+.cta .foto { left: 0; right: 0; top: 0; height: 640px; }
+.cta .texto { position: absolute; left: 96px; right: 96px; top: 712px; }
+.cta h2 { font-size: var(--t, 150px); }
+.cta p { margin-top: 22px; }
+.cta .botao {
+  display: inline-block; margin-top: 40px; padding: 26px 44px;
+  background: var(--papel); color: var(--noite); font-size: 46px; font-weight: 700;
+}
+.cta .assina { position: absolute; left: 96px; bottom: 120px; font-size: 34px; }
+
+/* Trava: tudo que falta conferir aparece assim, e o slide leva a faixa */
+.pend { background: #ffe14d; color: #1c0b36; padding: 0 .18em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.slide .faixa {
+  position: absolute; left: -200px; width: 1480px; top: 600px; transform: rotate(-24deg);
+  background: #ffe14d; color: #1c0b36; text-align: center; padding: 20px 0; z-index: 9;
+  font-size: 52px; font-weight: 700; opacity: .93;
+}
