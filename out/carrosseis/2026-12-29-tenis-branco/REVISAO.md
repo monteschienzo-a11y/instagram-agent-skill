@@ -22,13 +22,15 @@ Não tem preço, tamanho nem estoque: **não precisa conferir o site no dia**.
 | Sombra em vez de sol | [Correio Braziliense](https://www.correiobraziliense.com.br/cbradar/o-sol-e-a-secadora-amarelam-o-tenis-branco-lavar-a-mao-e-secar-a-sombra-mantem-a-cor/) |
 | Papel dentro para puxar a umidade | [Mercado Livre](https://www.mercadolivre.com.br/blog/como-limpar-tenis-nike-passo-a-passo). Dica comum, não é orientação da Nike |
 
-As páginas foram consultadas pelo resultado de busca em 26/12/2026, em inglês no caso da Nike. Abra a primeira antes de aprovar: é ela que sustenta a capa.
+As páginas foram consultadas pelo resultado de busca em 26/12/2026, em inglês no caso da Nike. O site da Nike não abriu na sessão que produziu a arte.
+
+- [ ] **Abrir a primeira página e confirmar a frase antes de programar.** É ela que sustenta a capa.
 
 As fotos são do catálogo da loja ([Nike Downshifter 13 Branco](https://www.salloutlet.com/produto/nike-downshifter-13)), só recortadas. Sem retoque e sem IA.
 
 ## Para decidir antes de aprovar
 
-- [ ] **Citar a Nike na capa.** Se preferir não citar, troque o apoio por "Na mão, são 3 passos." e tire "A própria Nike não recomenda" da legenda.
+- [x] **Citar a Nike na capa:** aprovado em 26/12/2026.
 - [ ] **Mesmo tênis da segunda.** Os recortes são fechados para não parecer repetido, mas é o mesmo par.
 
 Aprovado e postado, acrescente em `.claude/instagram/log.md`:
