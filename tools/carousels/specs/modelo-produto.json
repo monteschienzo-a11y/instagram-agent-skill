@@ -1,0 +1,82 @@
+{
+  "nome": "MODELO · carrossel de produto (não publicável)",
+  "data": "modelo",
+  "slug": "produto",
+  "conta": "@sall.outlet.10",
+  "tem_dado_do_dia": true,
+  "conferido_em": "",
+  "slides": [
+    {
+      "tipo": "capa",
+      "foto": "",
+      "falta": "FOTO REAL DO PRODUTO\nbaixar da página do produto",
+      "titulo": "{{gancho curto}}",
+      "texto": "{{nome do produto no site}}",
+      "alt": "{{descrever a foto real da capa}}"
+    },
+    {
+      "tipo": "detalhe",
+      "fundo": "claro",
+      "foto": "",
+      "falta": "FOTO REAL DE DETALHE\nsola, cabedal ou etiqueta",
+      "titulo": "{{o detalhe}}",
+      "texto": "{{um fato visível na foto ou escrito na página}}",
+      "alt": "{{descrever o detalhe}}"
+    },
+    {
+      "tipo": "etiqueta",
+      "fundo": "roxo",
+      "titulo": "Tá na etiqueta",
+      "linhas": [
+        [
+          "Tamanhos",
+          "{{conferir no site}}"
+        ],
+        [
+          "Condição",
+          "{{conferir no site}}"
+        ],
+        [
+          "Preço",
+          "{{R$ conferir}}"
+        ]
+      ],
+      "nota": "Conferido em {{dia/mês}}. Pode mudar no site.",
+      "alt": "Etiqueta com tamanhos, condição e preço: {{repetir os dados}}"
+    },
+    {
+      "tipo": "passos",
+      "fundo": "claro",
+      "titulo": "Mede antes de pedir",
+      "passos": [
+        "Encosta o calcanhar na parede, com o pé numa folha.",
+        "Marca a ponta do dedo mais longo e mede em centímetros.",
+        "Compara com os centímetros da etiqueta de um tênis que te serve."
+      ],
+      "foto": "",
+      "falta": "FOTO REAL DO PRODUTO",
+      "alt": "Três passos para medir o pé em centímetros e comparar com a etiqueta de um tênis que serve."
+    },
+    {
+      "tipo": "cta",
+      "foto": "",
+      "falta": "FOTO REAL DO PRODUTO",
+      "titulo": "Garante o seu",
+      "texto": "Tamanhos e preço na página do produto.",
+      "botao": "Link na bio",
+      "assinatura": "SALL Outlet — exclusividade e estilo.",
+      "alt": "Chamada final: garante o seu pelo link na bio."
+    }
+  ],
+  "legenda": "{{gancho com o nome do produto}}\n\n{{um fato da página do produto}}\n\nGarante o seu pelo link na bio.\n\nSALL Outlet — exclusividade e estilo.",
+  "produtos": [
+    {
+      "nome": "{{nome}}",
+      "url": "{{link da página do produto}}",
+      "preco": "{{R$ 0,00}}",
+      "pix": "{{R$ 0,00}}",
+      "tamanho": "{{00}}",
+      "condicao": "{{SEMINOVO ou USADO}}"
+    }
+  ]
+}

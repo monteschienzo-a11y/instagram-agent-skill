@@ -1,0 +1,5 @@
+1. {{descrever a foto real da capa}}
+2. {{descrever o detalhe}}
+3. Etiqueta com tamanhos, condição e preço: {{repetir os dados}}
+4. Três passos para medir o pé em centímetros e comparar com a etiqueta de um tênis que serve.
+5. Chamada final: garante o seu pelo link na bio.
